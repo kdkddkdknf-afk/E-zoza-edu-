@@ -1,0 +1,272 @@
+.classroom .classroom-form {
+  align-items: start;
+}
+
+.classroom-form > .classroom-actions {
+  grid-column: 1 / -1;
+}
+
+.classroom-field {
+  display: grid;
+  gap: .4rem;
+  min-width: 0;
+  font-weight: 650;
+}
+
+.classroom-field span {
+  font-size: .9rem;
+}
+
+.classroom .classroom-field input,
+.classroom .classroom-field textarea,
+.classroom .classroom-field select {
+  min-width: 0;
+  width: 100%;
+}
+
+.classroom-check {
+  display: flex;
+  align-items: flex-start;
+  gap: .45rem;
+  cursor: pointer;
+}
+
+.classroom .classroom-check input {
+  inline-size: 1rem;
+  block-size: 1rem;
+  margin: .15rem 0 0;
+}
+
+.classroom-actions,
+.classroom-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem .75rem;
+}
+
+.classroom-card-header h2 {
+  margin: 0;
+}
+
+.classroom-empty {
+  margin: 0;
+}
+
+.classroom-details {
+  padding: .65rem .85rem;
+  border: 1px solid var(--line, #e2e8e2);
+  border-radius: .65rem;
+  min-width: 11rem;
+}
+
+.classroom-details > summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.classroom-details[open] > summary {
+  margin-block-end: .75rem;
+}
+
+.classroom-details > .classroom-actions {
+  margin-block-start: .75rem;
+}
+
+.classroom .table-wrap {
+  grid-column: 1 / -1;
+}
+
+.classroom .table-wrap table {
+  width: 100%;
+}
+
+.classroom .table-wrap td {
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.classroom-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.classroom-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: .15rem .55rem;
+  background: #e8f5eb;
+  border-radius: 1rem;
+  color: #245641;
+  font-size: .85rem;
+  font-weight: 650;
+}
+
+.classroom-badge.blocked {
+  background: #fbe8e3;
+  color: #872a21;
+}
+
+.classroom-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+
+.classroom-review {
+  display: grid;
+  gap: .45rem;
+  padding: .85rem 1rem;
+  background: #f3f8f3;
+  border-radius: .65rem;
+}
+
+.classroom-file {
+  justify-self: start;
+  overflow-wrap: anywhere;
+}
+
+.classroom-file-picker :is(.button, input) {
+  cursor: pointer;
+}
+
+.classroom .classroom-file-picker .classroom-sr {
+  inline-size: 1px;
+  block-size: 1px;
+}
+
+.classroom-file-picker input:focus-visible + .button {
+  outline: 2px solid var(--forest, #2d6645);
+  outline-offset: 2px;
+}
+
+.classroom-dialog {
+  width: min(90vw, 26rem);
+  padding: 1.25rem;
+  border: 1px solid var(--line, #e2e8e2);
+  border-radius: .75rem;
+  color: var(--ink, #21362b);
+}
+
+.classroom-dialog::backdrop {
+  background: #142c2180;
+}
+
+.classroom-dialog .classroom-actions {
+  justify-content: flex-end;
+  margin-block-start: 1rem;
+}
+
+.classroom-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: .85rem;
+}
+
+.classroom-stat {
+  display: grid;
+  gap: .3rem;
+}
+
+.classroom-stat strong {
+  font-size: clamp(1.2rem, 2.3vw, 1.65rem);
+  color: var(--forest-deep, #183f2d);
+}
+
+.classroom-log-details {
+  display: grid;
+  grid-template-columns: minmax(5rem, max-content) minmax(6rem, 1fr);
+  gap: .35rem .75rem;
+  margin: 0;
+}
+
+.classroom-log-details dd {
+  margin: 0;
+}
+
+.classroom-log-details dt {
+  font-weight: 600;
+}
+
+.classroom-chat {
+  gap: .9rem;
+}
+
+.classroom-stream {
+  display: grid;
+  align-content: start;
+  gap: .75rem;
+  overflow-y: auto;
+  min-height: 14rem;
+  max-height: min(50vh, 34rem);
+  padding: .75rem;
+  border: 1px solid var(--line, #e2e8e2);
+  border-radius: .75rem;
+  background: #f8faf7;
+}
+
+.classroom-message {
+  display: grid;
+  gap: .45rem;
+  padding: .75rem;
+  border: 1px solid var(--line, #e2e8e2);
+  border-radius: .65rem;
+  background: #fff;
+  min-width: 0;
+}
+
+.classroom-message.teacher {
+  border-color: #acd3b4;
+  background: #f1f8f1;
+}
+
+.classroom-message time {
+  margin-inline-start: auto;
+  font-size: .85rem;
+}
+
+.classroom-message .button {
+  padding: .2rem .55rem;
+  min-height: 2rem;
+  font-size: .85rem;
+}
+
+.classroom-composer {
+  display: grid;
+  gap: .5rem;
+}
+
+.classroom-composer textarea {
+  width: 100%;
+  min-height: 4rem;
+}
+
+.classroom-reply,
+.classroom-pin {
+  margin: 0;
+  padding: .5rem .65rem;
+  border-inline-start: 3px solid #479d64;
+  background: #e9f5ed;
+  border-radius: .35rem;
+  overflow-wrap: anywhere;
+}
+
+.classroom-pin .classroom-card-header {
+  justify-content: space-between;
+  margin-bottom: .3rem;
+}
+
+.classroom-composer .classroom-reply:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+}
+
+.classroom [hidden] {
+  display: none;
+}

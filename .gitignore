@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/
+logs/
+*.sqlite
+*.sqlite-*
+*.ezoza
+coverage/
+npm-debug.log*
+verification/run-data/
